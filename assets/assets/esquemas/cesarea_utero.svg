@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680.0 300.0" width="680.0" height="300.0"><title>Cesárea: incisiones del útero</title><defs>
+  <radialGradient id="utero" cx="38%" cy="30%" r="75%">
+    <stop offset="0%" stop-color="#F9D3C4"/><stop offset="55%" stop-color="#E39A82"/><stop offset="100%" stop-color="#B9614B"/>
+  </radialGradient>
+  <radialGradient id="segmento" cx="50%" cy="30%" r="80%">
+    <stop offset="0%" stop-color="#FBE3D8"/><stop offset="100%" stop-color="#E8AE98"/>
+  </radialGradient>
+  <radialGradient id="vejiga" cx="40%" cy="30%" r="80%">
+    <stop offset="0%" stop-color="#FFF4D6"/><stop offset="100%" stop-color="#E2C27A"/>
+  </radialGradient>
+  <radialGradient id="piel" cx="40%" cy="30%" r="80%">
+    <stop offset="0%" stop-color="#FCE7DA"/><stop offset="70%" stop-color="#EFC3A8"/><stop offset="100%" stop-color="#D9A383"/>
+  </radialGradient>
+  <radialGradient id="liquido" cx="40%" cy="35%" r="70%">
+    <stop offset="0%" stop-color="#EAF4FD" stop-opacity="0.9"/><stop offset="100%" stop-color="#9CC6EE" stop-opacity="0.75"/>
+  </radialGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#E9EDF1"/><stop offset="50%" stop-color="#A9B1B9"/><stop offset="100%" stop-color="#6E7780"/>
+  </linearGradient>
+  <linearGradient id="plastico" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="100%" stop-color="#D5DDE4" stop-opacity="0.9"/>
+  </linearGradient>
+  <linearGradient id="meso" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F9DCE6" stop-opacity="0.95"/><stop offset="100%" stop-color="#F3C3D3" stop-opacity="0.55"/>
+  </linearGradient>
+</defs><rect width="680.0" height="300.0" fill="#FAFAFA"/><g transform="translate(20.0,24.0)"><rect width="204.0" height="196.0" rx="12" fill="#FFFFFF" stroke="#E1E1E1"/><g transform="translate(7.0,0)"><ellipse cx="98.0" cy="186.0" rx="50.0" ry="5.0" fill="#000000" fill-opacity="0.10"/><ellipse cx="95" cy="168" rx="38" ry="13" fill="url(#vejiga)" stroke="#C9A85A"/><ellipse cx="95" cy="82" rx="60" ry="72" fill="url(#utero)" stroke="#A9533F" stroke-width="1.2"/><path d="M44 118 Q95 150 146 118 L136 150 Q95 168 54 150 Z" fill="url(#segmento)" stroke="#D49A85"/><path d="M50 150 Q95 166 140 150" fill="none" stroke="#8C6450" stroke-width="1.2" stroke-dasharray="4 3"/><ellipse cx="72" cy="40" rx="14" ry="9" fill="#FFFFFF" fill-opacity="0.35"/><path d="M62 136 Q95 150 128 136" fill="none" stroke="#185FA5" stroke-width="3.6" stroke-linecap="round"/></g></g><text x="122.0" y="242.0" font-family="sans-serif" font-size="12.0" fill="#444444" text-anchor="middle">Transversa segmentaria (Kerr):</text><text x="122.0" y="258.0" font-family="sans-serif" font-size="12.0" fill="#444444" text-anchor="middle">la de elección</text><g transform="translate(238.0,24.0)"><rect width="204.0" height="196.0" rx="12" fill="#FFFFFF" stroke="#E1E1E1"/><g transform="translate(7.0,0)"><ellipse cx="98.0" cy="186.0" rx="50.0" ry="5.0" fill="#000000" fill-opacity="0.10"/><ellipse cx="95" cy="168" rx="38" ry="13" fill="url(#vejiga)" stroke="#C9A85A"/><ellipse cx="95" cy="82" rx="60" ry="72" fill="url(#utero)" stroke="#A9533F" stroke-width="1.2"/><path d="M44 118 Q95 150 146 118 L136 150 Q95 168 54 150 Z" fill="url(#segmento)" stroke="#D49A85"/><path d="M50 150 Q95 166 140 150" fill="none" stroke="#8C6450" stroke-width="1.2" stroke-dasharray="4 3"/><ellipse cx="72" cy="40" rx="14" ry="9" fill="#FFFFFF" fill-opacity="0.35"/><path d="M95 124 L95 154" stroke="#854F0B" stroke-width="3.6" stroke-linecap="round"/></g></g><text x="340.0" y="242.0" font-family="sans-serif" font-size="12.0" fill="#444444" text-anchor="middle">Vertical segmentaria: segmento</text><text x="340.0" y="258.0" font-family="sans-serif" font-size="12.0" fill="#444444" text-anchor="middle">poco formado (pretérmino)</text><g transform="translate(456.0,24.0)"><rect width="204.0" height="196.0" rx="12" fill="#FFFFFF" stroke="#E1E1E1"/><g transform="translate(7.0,0)"><ellipse cx="98.0" cy="186.0" rx="50.0" ry="5.0" fill="#000000" fill-opacity="0.10"/><ellipse cx="95" cy="168" rx="38" ry="13" fill="url(#vejiga)" stroke="#C9A85A"/><ellipse cx="95" cy="82" rx="60" ry="72" fill="url(#utero)" stroke="#A9533F" stroke-width="1.2"/><path d="M44 118 Q95 150 146 118 L136 150 Q95 168 54 150 Z" fill="url(#segmento)" stroke="#D49A85"/><path d="M50 150 Q95 166 140 150" fill="none" stroke="#8C6450" stroke-width="1.2" stroke-dasharray="4 3"/><ellipse cx="72" cy="40" rx="14" ry="9" fill="#FFFFFF" fill-opacity="0.35"/><path d="M95 26 L95 112" stroke="#A32D2D" stroke-width="3.6" stroke-linecap="round"/></g></g><text x="558.0" y="242.0" font-family="sans-serif" font-size="12.0" fill="#444444" text-anchor="middle">Clásica (corporal): más riesgo</text><text x="558.0" y="258.0" font-family="sans-serif" font-size="12.0" fill="#444444" text-anchor="middle">de rotura en otro embarazo</text></svg>
